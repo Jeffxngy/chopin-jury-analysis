@@ -1,3 +1,5 @@
+rng(0); % fixed random seed everytime someoone random runs code it gives the same result
+
 %the driver of the whole competition
 T = readtable("../data/processed/scores.csv", "TextType", "string");
 [M1, n1, off1] = load_stage(T, "Stage 1");
