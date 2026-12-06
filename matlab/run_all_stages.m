@@ -44,6 +44,9 @@ namesSorted = n4(order);
 isLaureate = ismember(namesSorted, laureates);
 
 figure;
+%light theme
+theme(gcf, "light");
+
 b = barh(pSorted);
 b.FaceColor = "flat";                                  % allow one colour per bar
 b.CData(isLaureate, :)  = repmat([0.20 0.45 0.75], sum(isLaureate), 1);   % blue
@@ -58,4 +61,9 @@ title("Final round: how much did the jury's composition matter?");
 subtitle("Blue = real laureate, grey = no prize");
 
 if ~exist("../figures", "dir"), mkdir("../figures"); end
+
+xlim([0 1.12]); %numbers on the bar
+text(pSorted + 0.01, 1:numel(pSorted), compose("%.2f", pSorted), "VerticalAlignment", "middle"); 
+
+
 exportgraphics(gcf, "../figures/final_prize_probability.png", "Resolution", 200);
