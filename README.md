@@ -31,3 +31,11 @@ The long-term goal is to answer the question "how well would I do in the Chopin 
 ## How to run
 pip install -r requirements.txt
 python scripts/parse_scores.py
+
+Then in MATLAB, with the `matlab` folder as current folder: `run_all_stages`
+
+## Data
+Official scores from the [Chopin Institute](https://www.chopincompetition.pl/en/newsroom/19th-chopin-competition-judges-scores?id=144). Rules: [Jury Regulations](https://storage.nifc.pl/web_files/_plik/file_manager/files/813353_Rules_Jury_last_02.10.ENG.pdf) (§ XIII–XIV). The raw PDF is not included in this repo.
+
+## What I learned
+TODO: 3–5 bullet points from your Obsidian notes, in your words.
